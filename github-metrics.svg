@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="1937" class="">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="1759" class="">
     <defs>
         <style/>
     </defs>
-    <style>@keyframes animation-gauge{0%{stroke-dasharray:0 329}}@keyframes animation-rainbow{0%,to{color:#7f00ff;fill:#7f00ff}14%{color:#a933ff;fill:#a933ff}29%{color:#007fff;fill:#007fff}43%{color:#00ff7f;fill:#00ff7f}57%{color:#ff0;fill:#ff0}71%{color:#ff7f00;fill:#ff7f00}86%{color:red;fill:red}}svg{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;font-size:14px;color:#777}h1,h2,h3{margin:8px 0 2px;padding:0;color:#0366d6}h1{font-size:20px;font-weight:700}h2,h3{font-weight:400}h1 svg,h2 svg,h3 svg{fill:currentColor}h2{font-size:16px}h3{font-size:14px}section&gt;.field{margin-left:5px;margin-right:5px}.field{display:flex;align-items:center;margin-bottom:2px;white-space:nowrap}.field svg{margin:0 8px;fill:#959da5;flex-shrink:0}.row{display:flex;flex-wrap:wrap}.row section{flex:1 1 0}.column{display:flex;flex-direction:column;align-items:center}#metrics-end,.fill-width{width:100%}.margin-bottom{margin-bottom:16px}.margin-lr-auto{margin-left:auto;margin-right:auto}.avatar{border-radius:50%;margin:0 6px}.calendar.field{margin:4px 0 4px 7px}.calendar .day{outline:1px solid rgba(27,31,35,.04);outline-offset:-1px}svg.bar{margin:4px 0}.field.language{margin:0 8px;flex-grow:0}.field.language.details{display:flex;justify-content:space-between}.field.language.details small,.field.license.details small{display:flex;justify-content:space-between;color:#666;text-align:right}.field.language.details small&gt;*,.field.language.details&gt;*{flex:1 1 0}.field.language.details small&gt;:not(:last-child){margin-right:6px}.repository,footer{display:flex;flex-direction:column}footer{margin-top:8px;font-size:10px;font-style:italic;color:#666;text-align:right;justify-content:flex-end;padding:0 4px}.repository{width:100%;margin:6px 0}.repository .name{display:flex;align-items:center;justify-content:space-between;width:440px}.repository .name span:first-child{color:#58a6ff}.repository .name span:last-child{color:#666;font-size:10px}.repository .description{display:block;width:440px;white-space:normal}.repository .description,.repository .infos{color:#666;margin-left:38px;font-size:13px}.repository .infos&gt;div{display:flex;align-items:center;margin-right:16px}.repository .infos svg{margin:0 4px 0 0}svg.calendar{margin-left:13px;margin-top:4px}svg.calendar text{font-size:18px;fill:currentColor}.added{color:#3fb950}.people{padding:0 10px}.people .avatar{margin:0 2px}.field.license.details{display:flex;justify-content:space-between}code,span.code{background-color:#7777771f;padding:1px 5px;font-size:80%;border-radius:6px;color:#777;font-family:SFMono-Regular,Consolas,Liberation Mono,Menlo,monospace}code{display:inline-block}span.code{margin:0 4px -3px}:root{--color-calendar-graph-day-bg:#ebedf0;--color-calendar-graph-day-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-bg:#9be9a8;--color-calendar-graph-day-L2-bg:#40c463;--color-calendar-graph-day-L3-bg:#30a14e;--color-calendar-graph-day-L4-bg:#216e39;--color-calendar-halloween-graph-day-L1-bg:#ffee4a;--color-calendar-halloween-graph-day-L2-bg:#ffc501;--color-calendar-halloween-graph-day-L3-bg:#fe9600;--color-calendar-halloween-graph-day-L4-bg:#03001c;--color-calendar-winter-graph-day-L1-bg:#0a3069;--color-calendar-winter-graph-day-L2-bg:#0969da;--color-calendar-winter-graph-day-L3-bg:#54aeff;--color-calendar-winter-graph-day-L4-bg:#b6e3ff;--color-calendar-graph-day-L4-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L3-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L2-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-border:rgba(27,31,35,0.06)}</style>
+    <style>@keyframes animation-gauge{0%{stroke-dasharray:0 329}}@keyframes animation-rainbow{0%,to{color:#7f00ff;fill:#7f00ff}14%{color:#a933ff;fill:#a933ff}29%{color:#007fff;fill:#007fff}43%{color:#00ff7f;fill:#00ff7f}57%{color:#ff0;fill:#ff0}71%{color:#ff7f00;fill:#ff7f00}86%{color:red;fill:red}}svg{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;font-size:14px;color:#777}h1,h2,h3{margin:8px 0 2px;padding:0;color:#0366d6}h1{font-size:20px;font-weight:700}h2,h3{font-weight:400}h1 svg,h2 svg,h3 svg{fill:currentColor}h2{font-size:16px}h3{font-size:14px}section&gt;.field{margin-left:5px;margin-right:5px}.field{display:flex;align-items:center;margin-bottom:2px;white-space:nowrap}.field svg{margin:0 8px;fill:#959da5;flex-shrink:0}.row{display:flex;flex-wrap:wrap}.row section{flex:1 1 0}.column{display:flex;flex-direction:column;align-items:center}#metrics-end,.fill-width{width:100%}.margin-bottom{margin-bottom:16px}.margin-lr-auto{margin-left:auto;margin-right:auto}.avatar{border-radius:50%;margin:0 6px}.calendar.field{margin:4px 0 4px 7px}.calendar .day{outline:1px solid rgba(27,31,35,.04);outline-offset:-1px}.field.language{margin:0 8px;flex-grow:0}.repository,footer{display:flex;flex-direction:column}footer{margin-top:8px;font-size:10px;font-style:italic;color:#666;text-align:right;justify-content:flex-end;padding:0 4px}.repository{width:100%;margin:6px 0}.repository .name{display:flex;align-items:center;justify-content:space-between;width:440px}.repository .name span:first-child{color:#58a6ff}.repository .name span:last-child{color:#666;font-size:10px}.repository .description{display:block;width:440px;white-space:normal}.repository .description,.repository .infos{color:#666;margin-left:38px;font-size:13px}.repository .infos&gt;div{display:flex;align-items:center;margin-right:16px}.repository .infos svg{margin:0 4px 0 0}.activity{margin-bottom:12px}.activity .field{width:100%;overflow:hidden;text-overflow:ellipsis;max-width:450px;white-space:nowrap;margin-bottom:0}.activity .issue{display:inline;color:#58a6ff}.activity .code,code,span.code{background-color:#7777771f;border-radius:6px;color:#777;padding:1px 5px;font-size:80%;font-family:SFMono-Regular,Consolas,Liberation Mono,Menlo,monospace}.activity .code,span.code{margin:0 4px -3px}svg.calendar{margin-left:13px;margin-top:4px}svg.calendar text{font-size:18px;fill:currentColor}.added{color:#3fb950}.people{padding:0 10px}.people .avatar{margin:0 2px}code{display:inline-block}:root{--color-calendar-graph-day-bg:#ebedf0;--color-calendar-graph-day-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-bg:#9be9a8;--color-calendar-graph-day-L2-bg:#40c463;--color-calendar-graph-day-L3-bg:#30a14e;--color-calendar-graph-day-L4-bg:#216e39;--color-calendar-halloween-graph-day-L1-bg:#ffee4a;--color-calendar-halloween-graph-day-L2-bg:#ffc501;--color-calendar-halloween-graph-day-L3-bg:#fe9600;--color-calendar-halloween-graph-day-L4-bg:#03001c;--color-calendar-winter-graph-day-L1-bg:#0a3069;--color-calendar-winter-graph-day-L2-bg:#0969da;--color-calendar-winter-graph-day-L3-bg:#54aeff;--color-calendar-winter-graph-day-L4-bg:#b6e3ff;--color-calendar-graph-day-L4-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L3-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L2-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-border:rgba(27,31,35,0.06)}</style>
     <style/>
     <foreignObject x="0" y="0" width="100%" height="100%">
         <div xmlns="http://www.w3.org/1999/xhtml" xmlns:xlink="http://www.w3.org/1999/xlink" class="items-wrapper">
@@ -33,13 +33,13 @@
                                     <rect class="day" x="0" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="15" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="30" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="45" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="60" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
-                                    <rect class="day" x="75" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
-                                    <rect class="day" x="90" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
-                                    <rect class="day" x="105" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
-                                    <rect class="day" x="120" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="135" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
+                                    <rect class="day" x="45" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
+                                    <rect class="day" x="60" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
+                                    <rect class="day" x="75" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
+                                    <rect class="day" x="90" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
+                                    <rect class="day" x="105" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="120" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
+                                    <rect class="day" x="135" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="150" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="165" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="180" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
@@ -2065,6 +2065,11 @@
                                 <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
                                 <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
                             </g>
+                            <g transform="translate(-8.5, 11)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
                         </g>
                     </g>
                 </svg>
@@ -2190,7 +2195,7 @@
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                         <path fill-rule="evenodd" d="M2.75 1.5a.25.25 0 00-.25.25v12.5c0 .138.112.25.25.25h10.5a.25.25 0 00.25-.25V4.664a.25.25 0 00-.073-.177l-2.914-2.914a.25.25 0 00-.177-.073H2.75zM1 1.75C1 .784 1.784 0 2.75 0h7.586c.464 0 .909.184 1.237.513l2.914 2.914c.329.328.513.773.513 1.237v9.586A1.75 1.75 0 0113.25 16H2.75A1.75 1.75 0 011 14.25V1.75zm7 1.5a.75.75 0 01.75.75v1.5h1.5a.75.75 0 010 1.5h-1.5v1.5a.75.75 0 01-1.5 0V7h-1.5a.75.75 0 010-1.5h1.5V4A.75.75 0 018 3.25zm-3 8a.75.75 0 01.75-.75h4.5a.75.75 0 010 1.5h-4.5a.75.75 0 01-.75-.75z"/>
                                     </svg>
-                                    213k added, 141k removed
+                                    693k added, 158k removed
                                 </div>
                             </section>
                             <section>
@@ -2222,7 +2227,7 @@
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                         <path fill-rule="evenodd" d="M0 1.75A.75.75 0 01.75 1h4.253c1.227 0 2.317.59 3 1.501A3.744 3.744 0 0111.006 1h4.245a.75.75 0 01.75.75v10.5a.75.75 0 01-.75.75h-4.507a2.25 2.25 0 00-1.591.659l-.622.621a.75.75 0 01-1.06 0l-.622-.621A2.25 2.25 0 005.258 13H.75a.75.75 0 01-.75-.75V1.75zm8.755 3a2.25 2.25 0 012.25-2.25H14.5v9h-3.757c-.71 0-1.4.201-1.992.572l.004-7.322zm-1.504 7.324l.004-5.073-.002-2.253A2.25 2.25 0 005.003 2.5H1.5v9h3.757a3.75 3.75 0 011.994.574z"/>
                                     </svg>
-                                    261 views in last two weeks
+                                    232 views in last two weeks
                                 </div>
                             </section>
                         </div>
@@ -2272,37 +2277,29 @@
                         </g>
                         <g transform="translate(39,0)" fill="none" font-size="10" font-family="sans-serif" text-anchor="end">
                             <path class="domain" stroke="currentColor" d="M-6,5.5H0.5V276.5H-6"/>
-                            <g class="tick" opacity="1" transform="translate(0,7.579141708377792)">
-                                <line stroke="currentColor" x2="-6"/>
-                                <text fill="currentColor" x="-9" dy="0.32em">60k</text>
-                            </g>
-                            <g class="tick" opacity="1" transform="translate(0,52.05276113891852)">
-                                <line stroke="currentColor" x2="-6"/>
-                                <text fill="currentColor" x="-9" dy="0.32em">40k</text>
-                            </g>
-                            <g class="tick" opacity="1" transform="translate(0,96.52638056945926)">
+                            <g class="tick" opacity="1" transform="translate(0,36.15629835964098)">
                                 <line stroke="currentColor" x2="-6"/>
                                 <text fill="currentColor" x="-9" dy="0.32em">20k</text>
+                            </g>
+                            <g class="tick" opacity="1" transform="translate(0,88.57814917982047)">
+                                <line stroke="currentColor" x2="-6"/>
+                                <text fill="currentColor" x="-9" dy="0.32em">10k</text>
                             </g>
                             <g class="tick" opacity="1" transform="translate(0,141)">
                                 <line stroke="currentColor" x2="-6"/>
                                 <text fill="currentColor" x="-9" dy="0.32em">0.0</text>
                             </g>
-                            <g class="tick" opacity="1" transform="translate(0,185.47361943054077)">
+                            <g class="tick" opacity="1" transform="translate(0,193.42185082017951)">
+                                <line stroke="currentColor" x2="-6"/>
+                                <text fill="currentColor" x="-9" dy="0.32em">−10k</text>
+                            </g>
+                            <g class="tick" opacity="1" transform="translate(0,245.84370164035903)">
                                 <line stroke="currentColor" x2="-6"/>
                                 <text fill="currentColor" x="-9" dy="0.32em">−20k</text>
                             </g>
-                            <g class="tick" opacity="1" transform="translate(0,229.9472388610815)">
-                                <line stroke="currentColor" x2="-6"/>
-                                <text fill="currentColor" x="-9" dy="0.32em">−40k</text>
-                            </g>
-                            <g class="tick" opacity="1" transform="translate(0,274.4208582916222)">
-                                <line stroke="currentColor" x2="-6"/>
-                                <text fill="currentColor" x="-9" dy="0.32em">−60k</text>
-                            </g>
                         </g>
-                        <path d="M39,140.5L42.941,140.5L46.882,140.5L50.824,140.5L54.765,140.5L58.706,140.5L62.647,140.5L66.588,140.5L82.353,140.5L106,140.5L121.765,140.5L129.647,140.5L133.588,140.5L137.529,140.5L141.471,140.5L145.412,140.5L149.353,140.5L153.294,140.5L165.118,140.5L192.706,140.5L200.588,140.5L204.529,140.5L228.176,140.5L232.118,140.5L236.059,140.5L247.882,140.5L295.176,140.5L299.118,140.5L310.941,140.5L322.765,140.5L330.647,140.5L334.588,140.5L338.529,140.5L342.471,140.5L393.706,140.5L413.412,140.5L429.176,140.5L433.118,140.5L437.059,140.5L441,140.5L441,140.496L437.059,115.348L433.118,140.496L429.176,140.482L413.412,140.422L393.706,121.316L342.471,140.491L338.529,121.53L334.588,140.391L330.647,140.424L322.765,140.487L310.941,140.467L299.118,140.48L295.176,121.659L247.882,140.462L236.059,140.329L232.118,118.804L228.176,140.496L204.529,140.186L200.588,140.46L192.706,123.131L165.118,139.673L153.294,140.476L149.353,122.09L145.412,140.487L141.471,140.253L137.529,123.031L133.588,139.824L129.647,120.047L121.765,140.431L106,115.021L82.353,140.496L66.588,140.491L62.647,139.935L58.706,140.387L54.765,140.447L50.824,140.198L46.882,140.496L42.941,119.041L39,140.48Z" fill="rgb(63, 185, 80)"/>
-                        <path d="M39,140.5L42.941,140.5L46.882,140.5L50.824,140.5L54.765,140.5L58.706,140.5L62.647,140.5L66.588,140.5L82.353,140.5L106,140.5L121.765,140.5L129.647,140.5L133.588,140.5L137.529,140.5L141.471,140.5L145.412,140.5L149.353,140.5L153.294,140.5L165.118,140.5L192.706,140.5L200.588,140.5L204.529,140.5L228.176,140.5L232.118,140.5L236.059,140.5L247.882,140.5L295.176,140.5L299.118,140.5L310.941,140.5L322.765,140.5L330.647,140.5L334.588,140.5L338.529,140.5L342.471,140.5L393.706,140.5L413.412,140.5L429.176,140.5L433.118,140.5L437.059,140.5L441,140.5L441,140.502L437.059,142.744L433.118,140.502L429.176,140.64L413.412,140.558L393.706,140.711L342.471,140.507L338.529,140.591L334.588,140.556L330.647,140.544L322.765,140.507L310.941,140.524L299.118,140.516L295.176,276L247.882,140.529L236.059,140.749L232.118,143.28L228.176,140.502L204.529,140.544L200.588,140.547L192.706,140.598L165.118,140.958L153.294,140.538L149.353,176.275L145.412,140.518L141.471,140.751L137.529,140.516L133.588,141.096L129.647,144.138L121.765,140.571L106,141.394L82.353,140.502L66.588,140.518L62.647,140.518L58.706,140.551L54.765,140.56L50.824,140.547L46.882,140.504L42.941,141.403L39,140.52Z" fill="rgb(218, 54, 51)"/>
+                        <path d="M39,140.5L42.941,140.5L46.882,140.5L50.824,140.5L54.765,140.5L58.706,140.5L62.647,140.5L66.588,140.5L70.529,140.5L74.471,140.5L78.412,140.5L82.353,140.5L86.294,140.5L98.118,140.5L102.059,140.5L106,140.5L109.941,140.5L113.882,140.5L125.706,140.5L129.647,140.5L133.588,140.5L137.529,140.5L141.471,140.5L145.412,140.5L149.353,140.5L153.294,140.5L157.235,140.5L161.176,140.5L165.118,140.5L169.059,140.5L173,140.5L176.941,140.5L188.765,140.5L192.706,140.5L200.588,140.5L204.529,140.5L212.412,140.5L216.353,140.5L224.235,140.5L228.176,140.5L232.118,140.5L236.059,140.5L247.882,140.5L275.471,140.5L279.412,140.5L287.294,140.5L295.176,140.5L299.118,140.5L303.059,140.5L307,140.5L310.941,140.5L314.882,140.5L318.824,140.5L322.765,140.5L326.706,140.5L330.647,140.5L334.588,140.5L338.529,140.5L342.471,140.5L346.412,140.5L350.353,140.5L362.176,140.5L366.118,140.5L370.059,140.5L374,140.5L381.882,140.5L389.765,140.5L393.706,140.5L405.529,140.5L409.471,140.5L413.412,140.5L417.353,140.5L421.294,140.5L429.176,140.5L433.118,140.5L437.059,140.5L441,140.5L441,140.49L437.059,140.406L433.118,11.852L429.176,140.458L421.294,140.39L417.353,137.706L413.412,140.317L409.471,140.395L405.529,140.238L393.706,11.416L389.765,140.196L381.882,140.18L374,140.033L370.059,140.086L366.118,139.824L362.176,139.965L350.353,139.876L346.412,140.17L342.471,140.469L338.529,16.176L334.588,136.186L330.647,137.397L326.706,140.442L322.765,140.248L318.824,139.273L314.882,132.658L310.941,139.96L307,140.427L303.059,139.347L299.118,139.41L295.176,20.139L287.294,140.054L279.412,139.808L275.471,140.479L247.882,140.39L236.059,140.096L232.118,5L228.176,140.49L224.235,137.507L216.353,139.069L212.412,140.06L204.529,139.168L200.588,139.158L192.706,140.128L188.765,9.697L176.941,140.138L173,139.525L169.059,140.479L165.118,138.55L161.176,139.551L157.235,139.651L153.294,140.49L149.353,134.073L145.412,139.137L141.471,139.666L137.529,140.49L133.588,138.492L129.647,27.305L125.706,140.411L113.882,140.474L109.941,139.273L106,121.282L102.059,137.418L98.118,139.011L86.294,140.107L82.353,31.898L78.412,140.395L74.471,140.023L70.529,140.484L66.588,140.479L62.647,140.442L58.706,140.233L54.765,140.159L50.824,139.661L46.882,140.343L42.941,23.573L39,129.916Z" fill="rgb(63, 185, 80)"/>
+                        <path d="M39,140.5L42.941,140.5L46.882,140.5L50.824,140.5L54.765,140.5L58.706,140.5L62.647,140.5L66.588,140.5L70.529,140.5L74.471,140.5L78.412,140.5L82.353,140.5L86.294,140.5L98.118,140.5L102.059,140.5L106,140.5L109.941,140.5L113.882,140.5L125.706,140.5L129.647,140.5L133.588,140.5L137.529,140.5L141.471,140.5L145.412,140.5L149.353,140.5L153.294,140.5L157.235,140.5L161.176,140.5L165.118,140.5L169.059,140.5L173,140.5L176.941,140.5L188.765,140.5L192.706,140.5L200.588,140.5L204.529,140.5L212.412,140.5L216.353,140.5L224.235,140.5L228.176,140.5L232.118,140.5L236.059,140.5L247.882,140.5L275.471,140.5L279.412,140.5L287.294,140.5L295.176,140.5L299.118,140.5L303.059,140.5L307,140.5L310.941,140.5L314.882,140.5L318.824,140.5L322.765,140.5L326.706,140.5L330.647,140.5L334.588,140.5L338.529,140.5L342.471,140.5L346.412,140.5L350.353,140.5L362.176,140.5L366.118,140.5L370.059,140.5L374,140.5L381.882,140.5L389.765,140.5L393.706,140.5L405.529,140.5L409.471,140.5L413.412,140.5L417.353,140.5L421.294,140.5L429.176,140.5L433.118,140.5L437.059,140.5L441,140.5L441,140.505L437.059,140.579L433.118,140.547L429.176,140.83L421.294,140.904L417.353,150.502L413.412,140.636L409.471,140.558L405.529,141.208L393.706,140.767L389.765,140.626L381.882,140.579L374,140.626L370.059,140.673L366.118,140.877L362.176,140.547L350.353,140.516L346.412,140.825L342.471,140.526L338.529,140.673L334.588,140.919L330.647,141.727L326.706,140.537L322.765,140.631L318.824,140.516L314.882,140.526L310.941,140.642L307,140.542L303.059,144.453L299.118,142.083L295.176,141.465L287.294,140.704L279.412,140.531L275.471,140.521L247.882,140.589L236.059,141.087L232.118,146.906L228.176,140.505L224.235,140.563L216.353,140.531L212.412,140.773L204.529,141.265L200.588,145.113L192.706,140.704L188.765,140.61L176.941,140.815L173,141.25L169.059,140.521L165.118,141.58L161.176,140.946L157.235,140.783L153.294,140.51L149.353,144.353L145.412,141.323L141.471,141.323L137.529,140.505L133.588,141.942L129.647,141.69L125.706,140.573L113.882,140.516L109.941,142.078L106,142.487L102.059,140.573L98.118,141.25L86.294,140.83L82.353,140.825L78.412,140.694L74.471,140.531L70.529,140.516L66.588,140.542L62.647,140.521L58.706,140.621L54.765,140.778L50.824,140.615L46.882,140.568L42.941,142.974L39,141.538Z" fill="rgb(218, 54, 51)"/>
                     </svg>
                 </div>
             </section>
@@ -2316,127 +2313,9 @@
             </section>
             <section class="column">
                 <h3 class="field">Most used languages</h3>
-                <small>estimation from 47.4mb of code in 16888 edited files across 1373 commits</small>
-                <svg class="bar" xmlns="http://www.w3.org/2000/svg" width="460" height="8">
-                    <mask id="languages-bar">
-                        <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
-                    </mask>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="438.95426070840506" height="8" fill="#b07219"/>
-                    <rect mask="url(#languages-bar)" x="438.95426070840506" y="0" width="10.559117444891621" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="449.5133781532967" y="0" width="2.9752211919760616" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="452.48859934527275" y="0" width="2.4114228327491785" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="454.9000221780219" y="0" width="2.3948879409133443" height="8" fill="#02303a"/>
-                    <rect mask="url(#languages-bar)" x="457.29491011893526" y="0" width="1.4762111928421562" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="458.77112131177745" y="0" width="0.9300070639252697" height="8" fill="#083fa1"/>
-                    <rect mask="url(#languages-bar)" x="459.70112837570275" y="0" width="0.29887162429729963" height="8" fill="#ededed"/>
-                </svg>
+                <small>No push activity found</small>
                 <div class="row fill-width">
                     <section>
-                        <div class="field language details">
-                            <div class="field">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#b07219" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
-                                </svg>
-                                Java
-                            </div>
-                            <small>
-                                <div>239k lines</div>
-                                <div>9.53 MB</div>
-                                <div>95.42%</div>
-                            </small>
-                        </div>
-                        <div class="field language details">
-                            <div class="field">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#ededed" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
-                                </svg>
-                                TSX
-                            </div>
-                            <small>
-                                <div>6.43k lines</div>
-                                <div>229 kB</div>
-                                <div>2.3%</div>
-                            </small>
-                        </div>
-                        <div class="field language details">
-                            <div class="field">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#f1e05a" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
-                                </svg>
-                                JavaScript
-                            </div>
-                            <small>
-                                <div>1.76k lines</div>
-                                <div>64.6 kB</div>
-                                <div>0.65%</div>
-                            </small>
-                        </div>
-                        <div class="field language details">
-                            <div class="field">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#3178c6" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
-                                </svg>
-                                TypeScript
-                            </div>
-                            <small>
-                                <div>1.82k lines</div>
-                                <div>52.3 kB</div>
-                                <div>0.52%</div>
-                            </small>
-                        </div>
-                        <div class="field language details">
-                            <div class="field">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#02303a" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
-                                </svg>
-                                Gradle
-                            </div>
-                            <small>
-                                <div>1.48k lines</div>
-                                <div>52 kB</div>
-                                <div>0.52%</div>
-                            </small>
-                        </div>
-                        <div class="field language details">
-                            <div class="field">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#ededed" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
-                                </svg>
-                                Kotlin
-                            </div>
-                            <small>
-                                <div>732 lines</div>
-                                <div>32 kB</div>
-                                <div>0.32%</div>
-                            </small>
-                        </div>
-                        <div class="field language details">
-                            <div class="field">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#083fa1" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
-                                </svg>
-                                Markdown
-                            </div>
-                            <small>
-                                <div>270 lines</div>
-                                <div>20.1 kB</div>
-                                <div>0.2%</div>
-                            </small>
-                        </div>
-                        <div class="field language details">
-                            <div class="field">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#ededed" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
-                                </svg>
-                                XML
-                            </div>
-                            <small>
-                                <div>222 lines</div>
-                                <div>6.49 kB</div>
-                                <div>0.06%</div>
-                            </small>
-                        </div>
                     </section>
                 </div>
             </section>
@@ -2793,7 +2672,7 @@
             </section>
             <footer>
                 <span>These metrics do not include all private contributions</span>
-                <span>Last updated 25 Dec 2026, 04:56:37 (timezone Europe/Zagreb) with gh-metrics/metrics@3.35.0-beta</span>
+                <span>Last updated 26 Dec 2026, 04:54:38 (timezone Europe/Zagreb) with gh-metrics/metrics@3.35.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
